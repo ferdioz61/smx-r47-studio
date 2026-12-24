@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Deep obsidian / midnight slate squircle -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b202b"/>
+      <stop offset="100%" stop-color="#0f1218"/>
+    </linearGradient>
+
+    <!-- Crisp subtle border -->
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#2c3545" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#e040fb" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- Arm 1: Electric Cyan -> Royal Blue -->
+    <linearGradient id="armCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18ffff"/>
+      <stop offset="100%" stop-color="#2979ff"/>
+    </linearGradient>
+
+    <!-- Arm 2: Vibrant Magenta -> Deep Violet -->
+    <linearGradient id="armMag" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff4081"/>
+      <stop offset="55%" stop-color="#d500f9"/>
+      <stop offset="100%" stop-color="#651fff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle badge (fills canvas nicely for small KRunner/panel sizes) -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)" stroke="url(#rim)" stroke-width="6"/>
+
+  <!-- Bold geometric X-JAMMER prism emblem (razor-sharp at 22x22!) -->
+  <!-- Slash \ (Cyan -> Blue) -->
+  <path d="M56 56 L100 56 L200 200 L156 200 Z" fill="url(#armCyan)"/>
+
+  <!-- Slash / (Magenta -> Violet) -->
+  <path d="M156 56 L200 56 L100 200 L56 200 Z" fill="url(#armMag)"/>
+
+  <!-- Subtle dark bevel cut so the two arms interlock cleanly -->
+  <polygon points="128,96 160,128 128,160 96,128" fill="#0f1218"/>
+
+  <!-- Crisp center focus diamond (precision crosshair accent) -->
+  <polygon points="128,108 148,128 128,148 108,128" fill="#ffffff"/>
+  <polygon points="128,118 138,128 128,138 118,128" fill="#00e5ff"/>
+</svg>

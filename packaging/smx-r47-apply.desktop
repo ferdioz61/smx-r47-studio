@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=SMX-R47 Studio (Autostart Profile Applier)
+Comment=Applies active SMX-R47 profile once at login and exits
+Exec=python3 __APP_DIR__/main.py --cli apply-active
+Terminal=false
+OnlyShowIn=KDE;
+NoDisplay=true

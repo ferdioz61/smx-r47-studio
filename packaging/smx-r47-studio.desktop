@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=SMX-R47 Studio
+Comment=Rampage SMX-R47 X-JAMMER mouse control & customization utility
+Exec=python3 __APP_DIR__/main.py
+Icon=smx-r47-studio
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
